@@ -62,7 +62,7 @@ public class Produto {
     }
 
     @Override
-    public String toString(){
+    public String toString() {
         return "Codigo: " + this.codigo
                 + "\nNome: " + this.nome
                 + "\nPreço: " + this.preco
